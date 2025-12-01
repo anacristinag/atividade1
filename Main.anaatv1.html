@@ -1,0 +1,57 @@
+<html>
+<head>
+<title>Main.anaatv1</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style type="text/css">
+.s0 { color: #bcbec4;}
+</style>
+</head>
+<body bgcolor="#1e1f22">
+<table CELLSPACING=0 CELLPADDING=5 COLS=1 WIDTH="100%" BGCOLOR="#606060" >
+<tr><td><center>
+<font face="Arial, Helvetica" color="#000000">
+Main.anaatv1</font>
+</center></td></tr></table>
+<pre><span class="s0">import java.util.Scanner;</span>
+
+<span class="s0">public class CalculoMedias {</span>
+    <span class="s0">public static void main(String[] args) {</span>
+        <span class="s0">Scanner scanner = new Scanner(System.in);</span>
+
+        <span class="s0">//Declarar variáveis para armazenar as notas</span>
+        <span class="s0">double[] notas = new double[8];</span>
+
+        <span class="s0">//Entrada das notas</span>
+        <span class="s0">System.out.println(&quot;Digite as 8 notas anuais:&quot;);</span>
+        <span class="s0">for (int i = 0; i &lt; 8; i++) {</span>
+            <span class="s0">System.out.print(&quot;Nota&quot; + (i + 1) + &quot;:&quot;);</span>
+            <span class="s0">notas[i] = scanner.nextDouble();</span>
+        <span class="s0">}</span>
+
+        <span class="s0">//Calcular médias bimestrais</span>
+        <span class="s0">double mediaBimestral1 = (notas[0] + notas[1]) / 2;</span>
+        <span class="s0">double mediaBimestral2 = (notas[2] + notas[3]) / 2;</span>
+        <span class="s0">double mediaBimestral3 = (notas[4] + notas[5]) / 2;</span>
+        <span class="s0">double mediaBimestral4 = (notas[6] + notas[7]) / 2;</span>
+
+        <span class="s0">//Calcular médias semestrais</span>
+        <span class="s0">double mediaSemestral1 = (mediaBimestral1 + mediaBimestral2) / 2;</span>
+        <span class="s0">double mediaSemestral2 = (mediaBimestral3 + mediaBimestral4) / 2;</span>
+
+        <span class="s0">//Calcular média final</span>
+        <span class="s0">double mediaFinal = (mediaSemestral1 + mediaSemestral2) / 2;</span>
+
+        <span class="s0">// Imprimir resultados</span>
+        <span class="s0">System.out.println(&quot;\nResultados:&quot;);</span>
+        <span class="s0">System.out.println(&quot;Média Bimestral 1: &quot; + mediaBimestral1);</span>
+        <span class="s0">System.out.println(&quot;Média Bimestral 2: &quot; + mediaBimestral2);</span>
+        <span class="s0">System.out.println(&quot;Média Bimestral 3: &quot; + mediaBimestral3);</span>
+        <span class="s0">System.out.println(&quot;Média Bimestral 4: &quot; + mediaBimestral4);</span>
+        <span class="s0">System.out.println(&quot;Média Semestral 1: &quot; + mediaSemestral1);</span>
+        <span class="s0">System.out.println(&quot;Média Semestral 2: &quot; + mediaSemestral2);</span>
+        <span class="s0">System.out.println(&quot;Média Final: &quot; + mediaFinal);</span>
+    <span class="s0">}</span>
+<span class="s0">}</span>
+</pre>
+</body>
+</html>
